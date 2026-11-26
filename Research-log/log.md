@@ -2169,3 +2169,11 @@ Scripts and outputs: `Code/Fact-Checks/audit-313/` (README). Audit run by a suba
 - RAP (Hans): the JMP now answers whether input overreporting can be detected and measured from production data and how large its costs are (government; productivity measurement). The 1983 reform stays as evidence that overreporting is tax-motivated; ch. 8's policy results stay as additional evidence and may become a separate paper. Abstract unchanged.
 - Sent to supervisors (Hans).
 - After sending: JMP date moved to the `thanks:` footnote via `\today` (inline R does not run in YAML). Hans trimmed `JMP/abstract.qmd` and built an abstract-only document `JMP/HM-JMP-Abstract.qmd`; its reference list is removed with `suppress-bibliography: true` (commenting out the `{#refs}` div does not stop citeproc from appending it). Two abstract wording fixes proposed, not applied (Hans to decide): the deconvolution range sentence, and 'These methods typically rely on reported materials, the input that firms overreport.'
+
+## 2026-11-25/26 — Consistency checks after Hans's edits to ch. 2, 6, 7
+
+- Ch. 2 (Hans): materials FOC rearranged (price ratio net of taxes = marginal product); new `@eq-pf-econ` for the econometrician's production function, Y = K^aK L^aL M^b exp(omega + eps); the net share follows by dividing the FOC by it. Follow-ups applied: the sentence after the FOC reworded to match the swapped sides; ch. 4 now cites `@eq-pf-econ` instead of restating the function inline.
+- Ch. 6 (Hans): the W derivation spelled out step by step (`@eq-ob-ev`, definition of u, `@eq-pf-econ`). Maths checked.
+- Ch. 7 (Hans): the liable/exempt expectations are now taken against corporations, E[s | D^N=0, j], as in `@eq-fiscal-mean`, not against ln beta_j. D^L dropped; 1 - D^E throughout, including the regression paragraph.
+- JMP thanks now also name Daniel Chaves and Nail Kashaev.
+- Thesis and JMP both render with no unresolved references; the only warnings are the known duplicate identifiers from the thesis/JMP heading pairs.
