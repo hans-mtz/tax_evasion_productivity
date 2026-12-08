@@ -2177,3 +2177,10 @@ Scripts and outputs: `Code/Fact-Checks/audit-313/` (README). Audit run by a suba
 - Ch. 7 (Hans): the liable/exempt expectations are now taken against corporations, E[s | D^N=0, j], as in `@eq-fiscal-mean`, not against ln beta_j. D^L dropped; 1 - D^E throughout, including the regression paragraph.
 - JMP thanks now also name Daniel Chaves and Nail Kashaev.
 - Thesis and JMP both render with no unresolved references; the only warnings are the known duplicate identifiers from the thesis/JMP heading pairs.
+
+## 2026-12-07/08 — JMP talk deck (`Quarto-Slides/JMP-talk.qmd`, 45 min)
+
+- Review, then drafted the missing slides: Deconvolution (model section); Confidence set (test inversion, two moments, AR-type statistic; speaker note on "why not a regression with a dummy": same point estimates, but ln beta-hat taken as the truth is the same beta-hat used in the deconvolution and counterfactual); two Deconvolution results slides (one finding each, ch. 5 table, not the graph); Detection and the cost of evasion (q, kappa, psi); The evasion condition with the functional forms (psi = h(e) - delta0 + delta1 omega - delta2 omega^2, phi = 0); three Estimation slides (moments; ELVIS; identified set with tilde g, L_n, TS_n vs chi2_dg, conservative).
+- Rejected: "ELVIS: a test" (ELVIS integrates M out; the test gives the identified set); mentioning theta held fixed vs free on slides; two-column results layout; markups as a channel for the PF bias (the markup literature does not use GNR, which assumes price-taking).
+- Full-deck pass: symbols defined on the firm's problem; tilde W replaced by omega(M) from the production function (Hans), with links to the appendix PF, productivity and ELVIS slides; cuts commented out, not deleted. Quarto `[x](#sec-id)` links work in Beamer (Beamer turns the frame's `\label` into a link target; checked in the PDF).
+- Renders with no overfull boxes. Rendering rewrites the tracked `JMP-talk.tex` (keep-tex) and creates `Quarto-Slides/.gitignore`.

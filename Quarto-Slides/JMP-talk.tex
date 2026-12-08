@@ -271,7 +271,7 @@
 \title{\texorpdfstring{Tax Evasion and
 Productivity}{Tax Evasion and Productivity}}
 \author{Hans Martinez}
-\date{October 22, 2026}
+\date{December 8, 2026}
 \institute{Western University}
 
 \begin{document}
@@ -293,8 +293,12 @@ Productivity}{Tax Evasion and Productivity}}
 \item
   VAT allows firms to deduct taxes paid on their purchases from the
   taxes collected on sales
-\item
-  By overreporting their inputs, firms can reduce their tax bill
+
+  \begin{itemize}
+  \tightlist
+  \item
+    By overreporting their inputs, firms can reduce their tax bill
+  \end{itemize}
 \item
   Input overreporting is widespread: a common practice and a concern
   among OECD countries \sm{(OECD 2017)}
@@ -319,84 +323,32 @@ overreporting? How much does overreporting of inputs cost the
 government?
 \end{frame}
 
-\begin{frame}{Why is it difficult to detect?}
-\protect\phantomsection\label{why-is-it-difficult-to-detect}
+\begin{frame}{Identification challenge}
+\protect\phantomsection\label{identification-challenge}
 \begin{itemize}
 \tightlist
 \item
-  Overreporting is unobserved: firms conceal their actions because it is
-  illegal
-\item
-  Tax-evading firms might \emph{pass} as low-productivity firms
-\item
-  For a given level of output, high input use by a firm might be because
-  the firm is overreporting or because its productivity is low
-\end{itemize}
-\end{frame}
-
-\begin{frame}{What have people done?}
-\protect\phantomsection\label{what-have-people-done}
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Transaction-level data and administrative records}
-  \sm{(Carrillo et al. 2022; Zumaya et al. 2021)}
+  Tax evasion in general is hard to detect and measure:
 
   \begin{itemize}
   \tightlist
   \item
-    False invoicing, ghost-firm invoices, invoice mills
-  \item
-    Access to this data is restricted; it is conditional on detected
-    evasion
+    firms conceal their actions because it is illegal
   \end{itemize}
 \item
-  \textbf{On the consumer side:} a benchmark group to measure
-  misreporting from potentially evading individuals \sm{(Pissarides and
-  Weber 1989; Gorodnichenko et al. 2009)}
+  Fundamental problem of overreporting: tax-evading firms might
+  \emph{pass} as low-productivity firms
 
   \begin{itemize}
   \tightlist
   \item
-    Self-employed vs.~employees
+    For a given level of output, high input use by a firm might be
+    because the firm is overreporting or
   \item
-    The self-employed might underreport their income to pay less income
-    tax; employees cannot misreport because their income is reported by
-    their employers
-  \item
-    Consumption is a function of true income: comparing their
-    consumption backs out how much the self-employed underreport
-  \end{itemize}
-\end{itemize}
-\end{frame}
-
-\begin{frame}{The natural analogue for firms: output}
-\protect\phantomsection\label{the-natural-analogue-for-firms-output}
-\begin{itemize}
-\tightlist
-\item
-  Output is a function of true inputs \sm{(assuming output is correctly
-  reported)}
-\item
-  If we knew the production function (PF) and productivity, we could
-  back out true inputs: the difference between reported and true inputs
-  is the overreporting
-\item
-  However, we rely on \emph{reported inputs} to recover the PF and
-  productivity
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Proxy-variable methods rely on the \emph{flexible} input
-    \sm{(Levinsohn and Petrin 2003; Ackerberg et al. 2015; Gandhi et al.
-    2020)}
-  \item
-    If the flexible input is deductible, firms might overreport it:
-    materials, in my application
+    because its productivity is low
   \end{itemize}
 \item
-  We have to solve the problem simultaneously, for overreporting and
+  Overreporting biases estimates of the production function and
   productivity
 \end{itemize}
 \end{frame}
@@ -406,60 +358,278 @@ government?
 \begin{itemize}
 \tightlist
 \item
-  Instead of looking into the PF equation, I take the FOC of the firm's
-  profit-maximization problem
+  I use a structural production function approach and benchmark group of
+  firms to detect and measure tax evasion through input overreporting
 \item
-  The FOC links the materials share of revenue to the materials
-  elasticity of output, up to measurement error
-
-  \begin{itemize}
-  \tightlist
-  \item
-    It does not depend on productivity (Hicks-neutral productivity)
-  \end{itemize}
+  I study a counterfactual policy change of adjusting the tax rate (on
+  purchases) and its effects on government tax revenue
 \item
-  Just like in the individuals' case, I estimate this elasticity from a
-  benchmark group of firms that do not overreport
-
-  \begin{itemize}
-  \tightlist
-  \item
-    The benchmark group can have different productivity than the
-    potentially tax-evading firms
-  \item
-    The critical assumption: both share a common technology
-  \end{itemize}
-\item
-  With the elasticity at hand, the difference between reported and true
-  materials reveals the overreporting, up to measurement error
+  I correct PF and productivity estimates for overreporting (not covered
+  in this presentation) \hyperlink{sec-app-pf}{(appendix)}
 \end{itemize}
 \end{frame}
 
-\begin{frame}{What do I find?}
-\protect\phantomsection\label{what-do-i-find}
-Colombian manufacturing, 1981--1991:
+\begin{frame}{Overview of results}
+\protect\phantomsection\label{overview-of-results}
+Colombian survey of manufacturing firms, 1981--1991:
 
 \begin{enumerate}
 \tightlist
 \item
-  \textbf{Detect:} overreporting in 9 of the 18 industries liable for
-  the sales tax (about two fifths of manufacturing output); none in the
-  2 exempt food industries
+  Overreporting is \textbf{widespread}:
+
+  \begin{enumerate}
+  \tightlist
+  \item
+    Overreporting detected in 9 of the 18 industries liable for the
+    sales tax;
+  \item
+    none in the 2 exempt food industries
+  \end{enumerate}
 \item
-  \textbf{Measure:} potentially tax-evading firms overreport on average
+  \textbf{Large:} Potentially tax-evading firms overreport on average
   4.5--23.1\% of their true materials, depending on the industry
 \item
-  \textbf{Cost:} undetected overreporting costs 4.7\% of gross sales-tax
-  revenue; a 1\% increase in the rate on purchases lowers net sales-tax
-  revenue by about 1.7\% of gross sales-tax revenue
+  \textbf{Costly:} Undetected overreporting costs 4.7\% of gross
+  sales-tax revenue;
 \item
-  \textbf{Productivity:} failing to correct for overreporting leads to
-  biased estimates of the PF and productivity
+  \textbf{Elastic response:} A 1\% increase in the tax rate on purchases
+  lowers net sales-tax revenue by about 1.7\% of gross sales-tax revenue
+\item
+  \textbf{Productivity bias:} Uncorrected estimates show wider
+  dispersion. The median of the 90/10 productivity ratio is 66\% larger.
+  \hyperlink{sec-app-productivity}{(appendix)}
 \end{enumerate}
 \end{frame}
 
-\begin{frame}{Setting: Colombia, 1981--1991}
-\protect\phantomsection\label{setting-colombia-19811991}
+\begin{frame}{Contribution}
+\protect\phantomsection\label{contribution}
+Tax evasion and tax compliance:
+
+\begin{itemize}
+\tightlist
+\item
+  Most of the literature has focused on tax evasion by sales
+  underreporting \sm{(Slemrod 2019)}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Bunching \sm{(Almunia and Lopez-Rodriguez 2018)}
+  \end{itemize}
+\item
+  The few papers on input overreporting rely on private
+  transaction-level data \sm{(Carrillo et al. 2022; Zumaya et al. 2021)}
+\item
+  On the consumer side: a benchmark group to measure misreporting from
+  potentially evading individuals \sm{(Pissarides and Weber 1989;
+  Gorodnichenko et al. 2009)}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Income and consumption of self-employed vs.~employees
+  \end{itemize}
+\item
+  I provide a method to detect and measure tax evasion through input
+  overreporting that is equally applicable to survey data and
+  confidential tax records.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Contribution (continued)}
+\protect\phantomsection\label{contribution-continued}
+Production function and measurement error literature:
+
+\begin{itemize}
+\tightlist
+\item
+  Overreporting is relevant in particular for proxy-variable methods
+  that rely on the flexible input to identify the PF parameters and
+  productivity \sm{(Levinsohn and Petrin 2003; Ackerberg et al. 2015;
+  Gandhi et al. 2020)}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If the flexible input is deductible, firms might overreport it
+    leading to biased estimates
+  \end{itemize}
+\item
+  Relevant for the literature building on productivity estimates coming
+  from these methods
+\item
+  Few papers on classical measurement error in capital
+  \sm{(Collard-Wexler and De Loecker 2020)}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Overreporting is a non-classical measurement error because firms
+    choose it strategically
+  \end{itemize}
+\item
+  I show that overreporting biases proxy-variable estimates of the PF
+  and productivity, and how to correct them
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Intuition of the method}
+\protect\phantomsection\label{intuition-of-the-method}
+\begin{itemize}
+\tightlist
+\item
+  Output is a function of true inputs \sm{(assuming output is correctly
+  reported)}
+\item
+  If we knew the production function (PF) and productivity, we could
+  solve for true inputs.
+\item
+  The difference between reported and true inputs is the overreporting.
+\item
+  However, we rely on \emph{reported inputs} to recover the PF and
+  productivity.
+\item
+  We have to solve the problem simultaneously, for overreporting and
+  productivity.
+\end{itemize}
+\end{frame}
+
+\section{Model}\label{model}
+
+\begin{frame}{Firms, taxes and overreporting}
+\protect\phantomsection\label{firms-taxes-and-overreporting}
+\begin{itemize}
+\tightlist
+\item
+  Price-taking firms maximize expected after-tax profits; they share a
+  common technology but differ in productivity
+\end{itemize}
+
+\[
+Y_{it}=K_{it}^{\alpha_K}L_{it}^{\alpha_L}M_{it}^{\beta}\exp(\omega_{it}+\varepsilon_{it})
+\]
+
+\begin{itemize}
+\tightlist
+\item
+  \(\omega_{it}\): productivity, known to the firm;
+  \(\varepsilon_{it}\): measurement error in output
+\item
+  Materials are flexible and deductible; firms report
+  \(M^*_{it}=M_{it}+e_{it}\), \(e_{it}\ge0\)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Overreporting is detected with a probability \(q(e)\) and costs
+    \(\kappa(e,\omega)\); both are zero for a firm that does not
+    overreport
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The firm's problem}
+\protect\phantomsection\label{the-firms-problem}
+\[
+\begin{aligned}
+  \max_{M,e,K,L}\;\mathbb{E}[\pi_{it}] = \;&(1-\tau_S)P_t E_{\varepsilon}[K_{it}^{\alpha_K}L_{it}^{\alpha_L}M_{it}^{\beta}\exp(\omega_{it}+\varepsilon_{it})]\\
+  &-(1-\tau_P)\rho_tM_{it}-r_tK_{it}-w_tL_{it}\\
+  &+\tau_P\rho_te_{it}\big[1-(1+\phi)q(e_{it})\big]-\kappa_{it}(e_{it},\omega_{it})
+\end{aligned}
+\]
+
+\begin{itemize}
+\tightlist
+\item
+  \(\tau_S,\tau_P\): sales-tax rates on sales and purchases;
+  \(P_t,\rho_t\): output and materials prices; \(\phi\): fine rate
+\item
+  Revenue net of the tax on sales; the cost of true materials net of the
+  credit on them; the rental cost of capital and the wage bill
+\item
+  The credit on overreported materials net of the expected repayment and
+  fine; the cost of evasion
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The materials FOC}
+\protect\phantomsection\label{the-materials-foc}
+\begin{itemize}
+\item
+  The FOC with respect to materials gives the log share of materials in
+  revenue, net of sales taxes: \[
+  \ln\left(\frac{(1-\tau_P)\rho_tM_{it}}{(1-\tau_S)P_tY_{it}}\right)=\ln\beta-\varepsilon_{it}
+  \]
+\item
+  \textbf{No selection:} Productivity does not appear in the share
+  (Hicks-neutral productivity)
+\item
+  With reported materials \(M^*_{it}\), the log share \(s_{it}\)
+  satisfies \begin{equation}\protect\phantomsection\label{eq-log-share}{
+  s_{it}=\ln\beta-\varepsilon_{it}+u_{it},
+  }\end{equation}
+\end{itemize}
+
+where \(u_{it}=\ln(M^*_{it}/M_{it})\ge0\).
+\end{frame}
+
+\begin{frame}{Testing for overreporting}
+\protect\phantomsection\label{testing-for-overreporting}
+\canskip
+
+\begin{itemize}
+\item
+  Benchmark firms do not overreport:
+  \(s_{it}=\ln\beta-\varepsilon_{it}\) gives
+  \(\ln\beta=E[s_{it}\mid\text{Benchmark}]\)
+\item
+  Tax-evading firms: Form the observed residual
+  \(\mathcal V_{it}=s_{it}-\ln\beta=u_{it}-\varepsilon_{it}\) \[
+  H_0:\ \mu_{\mathcal V}=0\qquad\text{vs.}\qquad H_1:\ \mu_{\mathcal V}>0
+  \]
+\item
+  One-sided: no firm has an incentive to underreport deductible inputs.
+  A rejection can only point to overreporting
+\item
+  The test does not depend on the functional forms of the detection
+  probability and the cost of evasion, nor on the Cobb-Douglas form of
+  the technology
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Deconvolution}
+\protect\phantomsection\label{deconvolution}
+\begin{itemize}
+\item
+  We can measure overreporting by deconvolving the measurement error
+  from the observed residual \(\mathcal V_{it}\)
+\item
+  Measurement error, \(\varepsilon_{it}\), is independent of
+  overreporting and has the same distribution between the benchmark and
+  tax-evading firms:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    We can learn its distribution \(f_\varepsilon\) from benchmark firms
+  \end{itemize}
+\item
+  The observed residual \(\mathcal V_{it}=u_{it}-\varepsilon_{it}\) is
+  the sum of two independent terms: its density is the convolution of
+  their densities \[
+  f_{\mathcal V}(\mathcal V)=\int f_u(\mathcal V+\varepsilon)\,f_\varepsilon(\varepsilon)\,\text{d}\varepsilon
+  \]
+\item
+  The ratio of overreported to true materials,
+  \(e_{it}/M_{it}=\exp(u_{it})-1\), follows by a change of variables
+\end{itemize}
+\end{frame}
+
+\section{Setting}\label{setting}
+
+\begin{frame}{Colombia, 1981--1991}
+\protect\phantomsection\label{colombia-19811991}
 \canskip
 
 \begin{itemize}
@@ -478,14 +648,13 @@ Colombian manufacturing, 1981--1991:
   The Colombian sales tax worked as a VAT: manufacturers credited the
   tax paid on their purchases against the tax charged on their sales
 \item
-  The credit rewards overreporting materials: each fictitious peso
-  lowers the tax liability by the rate on purchases
+  Materials were deductible
 
   \begin{itemize}
   \tightlist
   \item
-    Capital goods could not be credited and labour was not a taxed
-    purchase
+    Capital goods could not be credited and labour was not subject to
+    the sales tax
   \end{itemize}
 \item
   Weak enforcement: tax evasion flourished, and the tax authority
@@ -502,8 +671,8 @@ Colombian manufacturing, 1981--1991:
 \begin{itemize}
 \tightlist
 \item
-  Two kinds of scrutiny restrained corporations from overreporting:
-  government and market
+  The government and the market restrained corporations from
+  overreporting
 
   \begin{itemize}
   \tightlist
@@ -513,133 +682,83 @@ Colombian manufacturing, 1981--1991:
     Program of the Organization of American States and the
     Inter-American Development Bank 1965)}
   \item
-    Market: tradable shares subject corporations to market discipline;
-    the market penalizes aggressive tax behaviour even when it is legal
-    \sm{(Hanlon and Slemrod 2009)}
-  \end{itemize}
-\item
-  Limited liability companies (LLCs) and proprietorships faced only the
-  tax authority, whose audits were weak
-\item
-  Ecuador: tax evaded through fictitious purchases was 1.7\% for
-  corporations and 11.5\% for sole proprietorships \sm{(Carrillo et al.
-  2022)}
+    Market:
 
-  \begin{itemize}
-  \tightlist
-  \item
-    If corporations nonetheless overreport, my estimates are a lower
-    bound
+    \begin{itemize}
+    \tightlist
+    \item
+      tradable shares subject corporations to market discipline;
+    \item
+      the market penalizes aggressive tax behaviour even when it is
+      legal \sm{(Hanlon and Slemrod 2009)}
+    \end{itemize}
   \end{itemize}
 \item
-  Corporations have different productivities than the rest of the firms.
-  But that's OK: the critical assumption is a common technology
+  Limited liability companies (LLCs) and proprietorships along with
+  corporations are the most popular forms of juridical organization in
+  Colombia
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Model: firms, taxes and overreporting}
-\protect\phantomsection\label{model-firms-taxes-and-overreporting}
+\section{Results}\label{results}
+
+\begin{frame}{Confidence set}
+\protect\phantomsection\label{confidence-set}
 \begin{itemize}
-\tightlist
 \item
-  Price-taking firms maximize expected after-tax profits; they share a
-  common technology but differ in productivity \[
-  Y_{it}=K_{it}^{\alpha_K}L_{it}^{\alpha_L}M_{it}^{\beta}\exp(\omega_{it}+\varepsilon_{it})
+  Test inversion: test every candidate value \(\mu_0\in[0,1]\) and keep
+  the values the test does not reject; at the 5\% level, they form a
+  95\% confidence set for \(\mu_{\mathcal V}\) \sm{(Casella and Berger
+  2002)}
+\item
+  Two moments, one for each group; \(C_{it}=1\) for corporations, the
+  benchmark: \[
+  E\big[C_{it}(s_{it}-\ln\beta)\big]=0,\qquad E\big[(1-C_{it})(s_{it}-\ln\beta-\mu_0)\big]=0
+  \]
+\item
+  Test statistic \sm{(Anderson and Rubin 1949)}: \[
+  TS(\mu_0)=n\,\hat g(\ln\hat\beta,\mu_0)'\,\hat\Omega(\ln\hat\beta,\mu_0)^{-1}\,\hat g(\ln\hat\beta,\mu_0)
   \]
 
   \begin{itemize}
   \tightlist
   \item
-    \(\omega_{it}\): productivity, known to the firm;
-    \(\varepsilon_{it}\): measurement error in output
-  \end{itemize}
-\item
-  Materials are flexible and deductible; firms report
-  \(M^*_{it}=M_{it}+e_{it}\), \(e_{it}\ge0\)
-
-  \begin{itemize}
-  \tightlist
+    \(\hat g\): sample means of the two moments over the \(n\)
+    firm-years of the industry;
   \item
-    Overreporting is detected with a probability \(q(e)\) and costs
-    \(\kappa(e,\omega)\); both are zero for a firm that does not
-    overreport
-  \end{itemize}
-\end{itemize}
-\end{frame}
-
-\begin{frame}{Model: the firm's problem}
-\protect\phantomsection\label{model-the-firms-problem}
-\[
-\begin{aligned}
-  \max_{M,e,K,L}\;\mathbb{E}[\pi_{it}] = \;&(1-\tau_S)P_t E_{\varepsilon}[K_{it}^{\alpha_K}L_{it}^{\alpha_L}M_{it}^{\beta}\exp(\omega_{it}+\varepsilon_{it})]\\
-  &-(1-\tau_P)\rho_tM_{it}-r_tK_{it}-w_tL_{it}\\
-  &+\tau_P\rho_te_{it}\big[1-(1+\phi)q(e_{it})\big]-\kappa_{it}(e_{it},\omega_{it})
-\end{aligned}
-\]
-
-\begin{itemize}
-\tightlist
-\item
-  Revenue net of the tax on sales; the cost of true materials net of the
-  credit on them; the rental cost of capital and the wage bill
-\item
-  The credit on overreported materials net of the expected repayment and
-  fine; the cost of evasion
-\item
-  Underreporting would increase the tax liability: no firm has an
-  incentive to do so, \(e_{it}\ge0\)
-\end{itemize}
-\end{frame}
-
-\begin{frame}{Model: the materials FOC}
-\protect\phantomsection\label{model-the-materials-foc}
-\begin{itemize}
-\tightlist
-\item
-  The FOC with respect to materials gives the log share of materials in
-  revenue, net of sales taxes: \[
-  \ln\left(\frac{(1-\tau_P)\rho_tM_{it}}{(1-\tau_S)P_tY_{it}}\right)=\ln\beta-\varepsilon_{it}
-  \]
-
-  \begin{itemize}
-  \tightlist
+    \(\hat\Omega\): their covariance, clustered by plant and
+    re-estimated at each candidate
   \item
-    Productivity does not appear in the share (Hicks-neutral
-    productivity)
+    Taking \(\hat\beta\) as the true \(\beta\), under the null
+    \(TS\sim\chi^2_{\nu}\)
   \end{itemize}
-\item
-  With reported materials \(M^*_{it}\), the log share \(s_{it}\)
-  satisfies \[
-  s_{it}=\ln\beta-\varepsilon_{it}+u_{it},\qquad u_{it}=\ln(M^*_{it}/M_{it})\ge0
-  \]
 \end{itemize}
-\end{frame}
 
-\begin{frame}{Testing for overreporting}
-\protect\phantomsection\label{testing-for-overreporting}
-\canskip
+\note{Q: Why not regress \(s_{it}\) on a dummy for unincorporated firms?
 
 \begin{itemize}
 \tightlist
 \item
-  Corporations do not overreport: \(s_{it}=\ln\beta-\varepsilon_{it}\)
-  gives \(\ln\beta=E[s_{it}\mid\text{corporations}]\)
+  Also valid, with the same point estimates: the intercept is
+  \(\ln\hat\beta\) and the dummy's coefficient is
+  \(\hat\mu_{\mathcal V}\).
 \item
-  Unincorporated firms (LLCs, proprietorships): the observed residual
-  \(\mathcal V_{it}=s_{it}-\ln\beta=u_{it}-\varepsilon_{it}\) \[
-  H_0:\ \mu_{\mathcal V}=0\qquad\text{vs.}\qquad H_1:\ \mu_{\mathcal V}>0
-  \]
+  Main reason: I take \(\ln\hat\beta\) from corporations as the true
+  value. It is the same \(\hat\beta\) I use later in the deconvolution
+  and in the counterfactual, and the corporations' residuals at this
+  \(\hat\beta\) give \(f_\varepsilon\).
 \item
-  One-sided: no firm has an incentive to underreport deductible inputs.
-  A rejection can only point to overreporting
+  The regression's standard error would also carry the sampling error of
+  the intercept. The thesis appendix reports a bootstrap version of the
+  test that does.
 \item
-  The test does not depend on the functional forms of the detection
-  probability and the cost of evasion, nor on the Cobb-Douglas form of
-  the technology
+  The inversion re-estimates the covariance at each candidate \(\mu_0\);
+  a t-test fixes it at the estimate.
 \item
-  Confidence set for \(\mu_{\mathcal V}\) by test inversion, clustered
-  by plant
-\end{itemize}
+  The grid \([0,1]\) is the model's parameter space (\(u\ge0\)): if the
+  mean residual is negative, the set is empty, instead of a confidence
+  interval over negative values.
+\end{itemize}}
 \end{frame}
 
 \begin{frame}{Testing results}
@@ -675,10 +794,43 @@ Colombian manufacturing, 1981--1991:
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Counterfactual: the rate on purchases}
-\protect\phantomsection\label{counterfactual-the-rate-on-purchases}
+\begin{frame}{Deconvolution results}
+\protect\phantomsection\label{deconvolution-results}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{../Thesis/tables/ch05-overreporting-ratio.png}
+\end{center}
+
+\small
+
 \begin{itemize}
 \tightlist
+\item
+  Unincorporated firms overreport on average between 4.5\% (Printing and
+  publishing) and 23.1\% (Wearing apparel) of their true materials
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Deconvolution results}
+\protect\phantomsection\label{deconvolution-results-1}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{../Thesis/tables/ch05-overreporting-ratio.png}
+\end{center}
+
+\small
+
+\begin{itemize}
+\tightlist
+\item
+  Most firms overreport: across industries, the 10th percentile ranges
+  from 3.2\% to 18.0\% of true materials
+\end{itemize}
+\end{frame}
+
+\section{Counterfactual}\label{counterfactual}
+
+\begin{frame}{The rate on purchases}
+\protect\phantomsection\label{the-rate-on-purchases}
+\begin{itemize}
 \item
   How does net sales-tax revenue change as the government changes the
   sales-tax rate on purchases?
@@ -708,7 +860,6 @@ Colombian manufacturing, 1981--1991:
 \begin{frame}{The overreporting response: the evasion condition}
 \protect\phantomsection\label{the-overreporting-response-the-evasion-condition}
 \begin{itemize}
-\tightlist
 \item
   To compute the undetected overreporting at the new rate,
   \((1-q(\tilde e_i))\tilde e_i\), we need the firm's FOC with respect
@@ -717,10 +868,52 @@ Colombian manufacturing, 1981--1991:
   \]
 \item
   A higher tax rate on purchases raises overreporting
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Detection and the cost of evasion}
+\protect\phantomsection\label{detection-and-the-cost-of-evasion}
+\begin{itemize}
+\tightlist
 \item
-  The cost of evasion depends on productivity, which lets the model
-  match the observed pattern in recent evidence \sm{(Carrillo et al.
-  2022)}
+  Probability of detection, concave in overreporting: \[
+  q(e_{it})=\left(e_{it}\lambda_{0,jt}\right)^{\lambda_1},\qquad 0<\lambda_1<1
+  \]
+\end{itemize}
+
+\begin{itemize}
+\item
+  \(\lambda_{0,jt}\) is a scaling parameter and \(\lambda_1\) defines
+  the curvature of the probability of detection.
+\item
+  Cost of evasion, linear in overreporting and convex in productivity
+  \sm{(Carrillo et al. 2022)}: \[
+  \kappa_{it}(e_{it},\omega_{it})=e_{it}\exp\big(\delta_0-\delta_1\omega_{it}+\delta_2\omega_{it}^2+\psi_{it}\big)
+  \]
+\item
+  \(\psi_{it}\): idiosyncratic shock to the cost of evasion
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The evasion condition}
+\protect\phantomsection\label{the-evasion-condition}
+\begin{itemize}
+\tightlist
+\item
+  With functional forms and no fine (\(\phi=0\)), the FOC with respect
+  to \(e\) becomes
+\end{itemize}
+
+\[
+\psi_{it}=h(e_{it})-\delta_0+\delta_1\omega_{it}-\delta_2\omega_{it}^2
+\]
+
+\begin{itemize}
+\tightlist
+\item
+  where
+  \(h(e_{it})=\ln(\tau_P\rho_t)+\ln\big(1-(1+\lambda_1)(\lambda_{0,jt}e_{it})^{\lambda_1}\big)\)
+  is the log marginal benefit of overreporting
 \item
   Estimating \(q(e)\) and \(\kappa(e,\omega)\) requires the latent true
   materials
@@ -736,21 +929,40 @@ Colombian manufacturing, 1981--1991:
   materials \(M\): \[
   e(M)=M^*_{it}-M,\qquad\varepsilon(M)=\ln(M^*_{it}/M)-\mathcal V_{it},
   \] \[
-  \omega(M)=\tilde{\mathcal W}_{it}-(1-\beta)\varepsilon(M)
+  \omega(M)=y_{it}-\beta\ln M-\alpha_K k_{it}-\alpha_L l_{it}-\varepsilon(M)
   \]
+\end{itemize}
 
-  \begin{itemize}
-  \tightlist
-  \item
-    \(\mathcal V_{it}\): the observed residual of the test;
-    \(\tilde{\mathcal W}_{it}\): from the production-function estimates
-  \item
-    The evasion condition then gives the cost shock \(\psi(M)\)
-  \end{itemize}
+\[
+\psi(M)=h\big(e(M)\big)-\delta_0+\delta_1\omega(M)-\delta_2\omega(M)^2
+\]
+
+\begin{itemize}
+\tightlist
 \item
-  The model's independence assumptions give the moment conditions
-  \(E[g(M,Z,\theta)]=0\), e.g.~\(E[\psi]=0\), \(E[\psi\ln\tau_P]=0\),
-  \(E[\varepsilon]=0\)
+  \(\mathcal V_{it}\): the observed residual of the test;
+\item
+  where \(\ln X_{it}\equiv x_{it}\); \(\beta,\alpha_K,\alpha_L\) from
+  the production-function estimates \hyperlink{sec-app-pf}{(appendix)}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Estimation: moments}
+\protect\phantomsection\label{estimation-moments}
+\begin{itemize}
+\tightlist
+\item
+  The model's independence assumptions give many moment conditions,
+\end{itemize}
+
+\[
+E[\psi]=0,\quad E[\psi\ln\tau_P]=0,\quad E[\varepsilon]=0,\ \dots
+\]
+
+\begin{itemize}
+\tightlist
+\item
+  Let \(E[g(M,Z,\theta)]=0\) be the full set of moment conditions
 
   \begin{itemize}
   \tightlist
@@ -759,32 +971,56 @@ Colombian manufacturing, 1981--1991:
     \(\kappa\)
   \end{itemize}
 \item
-  I estimate the model with \emph{ELVIS}, Entropic Latent Variable
-  Integration via Simulation
+  Since \(M\) is not observed, we integrate it out:
 \end{itemize}
+
+\[
+E\Big[\int g(M,Z,\theta)\,f(M\mid Z)\,dM\Big]=0
+\]
 \end{frame}
 
-\begin{frame}{ELVIS: existence and optimization}
-\protect\phantomsection\label{elvis-existence-and-optimization}
+\begin{frame}{Estimation: ELVIS}
+\protect\phantomsection\label{estimation-elvis}
 \begin{itemize}
 \tightlist
 \item
-  Is there a distribution of \(M\) given \(Z\) with \(E[g]=0\)?
+  We find the parameters of the model with \emph{ELVIS}, Entropic Latent
+  Variable Integration via Simulation
 \item
-  Theorem 2.1 of Schennach (2014): the existence problem is equivalent
-  to an optimization problem \[
-  \inf_{f_{M|Z}}\big\|E[g(M,Z,\theta)]\big\|=0\iff\inf_{\gamma}\big\|E[\tilde g(Z,\theta,\gamma)]\big\|=0,
-  \] \[
-  \tilde g(Z,\theta,\gamma)=\frac{\int g(M,Z,\theta)\,e^{\gamma'g(M,Z,\theta)}f^0_{M|Z}(M|Z)\,dM}{\int e^{\gamma'g(M,Z,\theta)}f^0_{M|Z}(M|Z)\,dM}
-  \]
+  ELVIS: A method where we use simulation to sample from a
+  non-parametric distribution of the unobservables conditional on the
+  observables, such that the moment conditions hold, without a
+  parametric assumption on that distribution
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Estimation: the identified set}
+\protect\phantomsection\label{estimation-the-identified-set}
+\begin{itemize}
+\tightlist
 \item
-  Among the conditional distributions of \(M\) given \(Z\) that satisfy
-  the moment conditions, ELVIS selects the one with maximum entropy
-  relative to a reference density \(f^0_{M|Z}\); \(\gamma\) is the
-  Lagrange multiplier on the moment constraints
+  Since ELVIS is always going to find a distribution, we test whether
+  the moments are equal to zero
+
+  \begin{itemize}
+  \tightlist
+  \item
+    ELVIS gives the moments with \(M\) integrated out,
+    \(\tilde g(Z_i,\theta,\gamma)\), where \(\gamma\) is a parameter of
+    ELVIS \hyperlink{sec-app-elvis}{(appendix)}
+  \item
+    With
+    \(\hat g(\theta,\gamma)=n^{-1}\sum_i\tilde g(Z_i,\theta,\gamma)\)
+    and \(\hat V(\theta,\gamma)\) its covariance, clustered by plant: \[
+    \hat L_n(\theta)=\min_{\gamma}\tfrac12\,\hat g(\theta,\gamma)'\,\hat V(\theta,\gamma)^{-}\,\hat g(\theta,\gamma)
+    \]
+  \end{itemize}
 \item
-  Test: \(TS_n=2n\hat L_n(\theta)\) against \(\chi^2_{d_g}\)
-  (conservative, Theorem F.1)
+  \(TS_n(\theta)=2n\hat L_n(\theta)\), compared with \(\chi^2_{d_g}\): a
+  conservative test
+\item
+  The values of \(\theta\) that the test does not reject form the
+  identified set
 \end{itemize}
 \end{frame}
 
@@ -796,30 +1032,18 @@ Colombian manufacturing, 1981--1991:
   If we can write our counterfactual as a moment condition, then we can
   use ELVIS to answer the counterfactual
 \item
-  Add the counterfactual moment, with an auxiliary parameter \(T\), to
-  the set of moments: \(E\big[R_i(\Delta;M_i)-T\big]=0\)
+  Given values of the parameters that make the moment conditions hold,
+  we add the counterfactual moment, with an auxiliary parameter \(T\):
+  \(E\big[R_i(\Delta;M_i)-T\big]=0\)
 \item
-  For each \(T\): is there a distribution of the unobservables
-  conditional on the observables that satisfies the model's moments AND
-  the counterfactual moment? Yes or no
+  Confidence set by test inversion.
 
   \begin{itemize}
   \tightlist
   \item
-    The confidence set collects the values of \(T\) that the test does
-    not reject
-  \end{itemize}
-\item
-  Why a set: the entropy-maximizing distribution should not be treated
-  as the actual distribution of \(M\), since many conditional
-  distributions of \(M\) given \(Z\) may satisfy the moment condition
-  \sm{(Schennach 2022)}
-
-  \begin{itemize}
-  \tightlist
-  \item
-    ``Latent variable models are often set-identified'' \sm{(Schennach
-    2014, 346)}
+    For each \(T\): is there a distribution of the unobservables
+    conditional on the observables that satisfies the model's moments
+    AND the counterfactual moment? Yes or no
   \end{itemize}
 \end{itemize}
 \end{frame}
@@ -875,8 +1099,9 @@ industries where the test rejects} \small
 \begin{itemize}
 \tightlist
 \item
-  Elasticity: A 1\% increase lowers net sales-tax revenue by about 1.7\%
-  of gross sales-tax revenue \([1.47, 1.91]\)
+  Elasticity: A 1\% increase in the rate on purchases lowers net
+  sales-tax revenue by about 1.7\% of gross sales-tax revenue
+  \([1.47, 1.91]\)
 \item
   Cost:
 
@@ -913,18 +1138,34 @@ industries where the test rejects} \small
   purchases, and for productivity measurement
 \item
   A higher rate on purchases raises claimed deductions by more than its
-  mechanical effect:
-
-  \begin{itemize}
-  \tightlist
-  \item
-    net sales-tax revenue falls by more than the higher credit alone
-    implies
-  \end{itemize}
+  mechanical effect
 \end{itemize}
 \end{frame}
 
 \section{Appendix}\label{appendix}
+
+\begin{frame}{ELVIS: existence and optimization}
+\protect\phantomsection\label{sec-app-elvis}
+\begin{itemize}
+\item
+  Is there a distribution of \(M\) given \(Z\) with \(E[g]=0\)?
+\item
+  Theorem 2.1 of Schennach (2014): the existence problem is equivalent
+  to an optimization problem \[
+  \inf_{f_{M|Z}}\big\|E[g(M,Z,\theta)]\big\|=0\iff\inf_{\gamma}\big\|E[\tilde g(Z,\theta,\gamma)]\big\|=0,
+  \] \[
+  \tilde g(Z,\theta,\gamma)=\frac{\int g(M,Z,\theta)\,e^{\gamma'g(M,Z,\theta)}f^0_{M|Z}(M|Z)\,dM}{\int e^{\gamma'g(M,Z,\theta)}f^0_{M|Z}(M|Z)\,dM}
+  \]
+\item
+  Among the conditional distributions of \(M\) given \(Z\) that satisfy
+  the moment conditions, ELVIS selects the one with maximum entropy
+  relative to a reference density \(f^0_{M|Z}\); \(\gamma\) is the
+  Lagrange multiplier on the moment constraints
+\item
+  Test: \(TS_n=2n\hat L_n(\theta)\) against \(\chi^2_{d_g}\)
+  (conservative, Theorem F.1)
+\end{itemize}
+\end{frame}
 
 \begin{frame}[plain,noframenumbering]{Model estimates}
 \protect\phantomsection\label{model-estimates}
@@ -1037,7 +1278,7 @@ conservative test}
 \end{frame}
 
 \begin{frame}[plain,noframenumbering]{Production function estimates}
-\protect\phantomsection\label{production-function-estimates}
+\protect\phantomsection\label{sec-app-pf}
 \begin{center}
 \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{../Thesis/tables/ch06-pf-comparison.png}
 \end{center}
@@ -1053,7 +1294,7 @@ conservative test}
 \end{frame}
 
 \begin{frame}[plain,noframenumbering]{Productivity}
-\protect\phantomsection\label{productivity}
+\protect\phantomsection\label{sec-app-productivity}
 \begin{center}
 \includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{../Thesis/tables/ch06-productivity-comparison.png}
 \end{center}
@@ -1163,6 +1404,18 @@ Ackerberg, Daniel A, Kevin Caves, and Garth Frazer. 2015.
 Estimators.''} \emph{Econometrica} 83 (6): 2411--51.
 \url{https://doi.org/10.3982/ECTA13408}.
 
+\bibitem[\citeproctext]{ref-Almunia2018}
+Almunia, Miguel, and David Lopez-Rodriguez. 2018. {``Under the Radar:
+The Effects of Monitoring Firms on Tax Compliance †.''} \emph{American
+Economic Journal: Economic Policy} 10 (1): 1--38.
+\url{https://doi.org/10.1257/pol.20160229}.
+
+\bibitem[\citeproctext]{ref-AndersonRubin1949}
+Anderson, T. W., and Herman Rubin. 1949. {``Estimation of the Parameters
+of a Single Equation in a Complete System of Stochastic Equations.''}
+\emph{Annals of Mathematical Statistics} 20 (1): 46--63.
+\url{https://doi.org/10.1214/aoms/1177730090}.
+
 \bibitem[\citeproctext]{ref-Carrillo2022}
 Carrillo, Paul, Dave Donaldson, Dina Pomeranz, and Monica Singhal. 2022.
 \emph{Ghosting the Tax Authority: Fake Firms and Tax Fraud}. NBER.
@@ -1172,6 +1425,15 @@ Carrillo, Paul, Dave Donaldson, Dina Pomeranz, and Monica Singhal. 2022.
 CASE, and IHS. 2018. \emph{Study and Reports on the {VAT} Gap in the
 {EU}-28 Member States: 2018 Final Report}. TAXUD/2015/CC/131. {European
 Commission, Directorate General Taxation and Customs Union}.
+
+\bibitem[\citeproctext]{ref-CasellaBerger2002}
+Casella, George, and Roger L. Berger. 2002. \emph{Statistical
+Inference}. 2nd ed. Duxbury.
+
+\bibitem[\citeproctext]{ref-Collard2020}
+Collard-Wexler, Allan, and Jan De Loecker. 2020. \emph{Production
+Function Estimation and Capital Measurement Error}. NBER.
+\url{http://www.nber.org/papers/w22437}.
 
 \bibitem[\citeproctext]{ref-Gandhi2020}
 Gandhi, Amit, Salvador Navarro, and David A Rivers. 2020. {``On the
@@ -1236,10 +1498,10 @@ Schennach, Susane M. 2014. {``Entropic Latent Variable Integration via
 Simulation.''} \emph{Econometrica} 82 (1): 345--85.
 \url{https://doi.org/10.3982/ecta9748}.
 
-\bibitem[\citeproctext]{ref-Schennach2022}
-Schennach, Susanne M. 2022. {``Measurement Systems.''} \emph{Journal of
-Economic Literature} 60 (4): 1223--63.
-\url{https://doi.org/10.1257/jel.20211355}.
+\bibitem[\citeproctext]{ref-Slemrod2019}
+Slemrod, Joel. 2019. {``Tax Compliance and Enforcement.''} \emph{Journal
+of Economic Literature} 57 (4): 904--54.
+\url{https://doi.org/10.1257/JEL.20181437}.
 
 \bibitem[\citeproctext]{ref-Zumaya2021}
 Zumaya, Martin, Rita Guerrero, Eduardo Islas, et al. 2021.
