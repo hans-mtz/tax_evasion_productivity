@@ -21,3 +21,19 @@ test_inv_note <- function(chi, df) paste0(
     "plant-clustered, efficiently weighted moments; ", chi, " critical value (", df, "). ",
     "Where the region excludes 0, the test rejects no overreporting. $(\\,\\cdot\\,,\\ b]$: $\\mu=0$ is not rejected. ",
     "$\\dagger$ Empty region: every $\\mu\\in[0,1]$ is rejected.")
+## 4-digit robustness (1710-test-sic4.R): estimate and sharp region in one cell; bootstrap CI with one-sided stars
+fmt_mu_region <- function(mu, lo, hi) paste(sprintf("$%.3f$", mu), fmt_region(lo, hi))
+boot_stars <- function(p) dplyr::case_when(p < .01 ~ "***", p < .05 ~ "**", p < .1 ~ "*", TRUE ~ "")
+fmt_boot <- function(lo, hi, p) paste0(sprintf("$[%.3f,\\ %.3f]$", lo, hi), boot_stars(p))
+## Short ISIC Rev. 2 names of the 4-digit cells that enter the per-cell test (Data/Colombia/ciiu-rev2-en.csv, shortened)
+cell_names <- tribble(
+    ~sic_4, ~cell_name,
+    3111, "Meat", 3112, "Dairy products", 3115, "Oils and fats", 3116, "Grain mill products",
+    3121, "Food products n.e.c.", 3122, "Prepared animal feeds", 3134, "Soft drinks",
+    3211, "Spinning, weaving, finishing", 3213, "Knitting mills", 3220, "Wearing apparel",
+    3412, "Paper containers and boxes", 3420, "Printing and publishing", 3511, "Basic industrial chemicals",
+    3522, "Drugs and medicines", 3523, "Soap and cosmetics", 3529, "Chemical products n.e.c.",
+    3560, "Plastic products", 3699, "Non-metallic mineral products n.e.c.", 3813, "Structural metal products",
+    3819, "Fabricated metal products n.e.c.", 3831, "Electrical industrial machinery",
+    3839, "Electrical apparatus n.e.c.", 3843, "Motor vehicles"
+)
