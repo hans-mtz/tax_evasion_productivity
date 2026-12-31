@@ -46,11 +46,31 @@
 
 El otro top 5, *Quarterly Journal of Economics*: 0 refs. El resto de las 56 son libros, working papers, leyes, fuentes de Colombia y estadística.
 
-## Orden de envío sugerido
+## Por contribución y match con el journal (orden de envío)
 
-1. **JPE** (top 5): publicó los dos papers que el JMP conecta, Gandhi, Navarro y Rivers (2020) y Gorodnichenko et al. (2009).
-2. **REStud** (top 5): si destaco el método y la productividad.
-3. **Journal of Public Economics** (top field): el más natural por tema.
-4. **AEJ: Economic Policy** (top field): si pongo al frente el costo fiscal y el contrafactual.
+**1. JPE (top 5): por contribución**
+- Publicó los dos papers que el JMP conecta: Gandhi, Navarro y Rivers (2020), funciones de producción, y Gorodnichenko et al. (2009), medición de evasión con un grupo que reporta bien.
 
-Criterio: encaje con las referencias. No se revisaron tasas de aceptación ni tiempos de respuesta.
+**2. AER (top 5): por interés general**
+- El paper habla a economía pública, organización industrial y desarrollo. El método se puede aplicar en cualquier país con IVA y una encuesta de empresas.
+- Precedente: Pomeranz (2015), sobre evasión del IVA en empresas de un país en desarrollo.
+- En contra: van a preguntar qué aprendemos más allá de Colombia en los ochenta.
+
+**3. Journal of Public Economics (top field): por tema**
+- El destino más natural, y el primero por número de referencias. Ahí está Pissarides y Weber (1989), el enfoque que el JMP extiende de individuos a empresas.
+
+**4. AEJ: Economic Policy (top field): por la parte de política fiscal**
+- Encaja con el costo fiscal y el contrafactual. Ahí está Almunia y Lopez-Rodriguez (2018), el modelo más cercano.
+- Si viene de un rechazo en AER con buenos dictámenes, va antes que el Journal of Public Economics: es de la misma asociación y quizá se puedan transferir los dictámenes (por confirmar en la página de la AEA).
+
+**Descartada: REStud.** Encaja si el paper se vende como método, y la contribución es más amplia: medir evasión sin datos fiscales confidenciales, corregir la productividad y calcular el costo fiscal.
+
+Criterio: contribución y encaje. No se revisaron tasas de aceptación ni tiempos de respuesta.
+
+## Frase para la entrevista
+
+> I would send it to the JPE first, because my paper connects two papers published there: Gandhi, Navarro and Rivers on production functions, and Gorodnichenko and coauthors on measuring tax evasion. If it doesn't work out, the Journal of Public Economics is the natural home.
+
+Si preguntan "Why not the AER?":
+
+> It's also an option, because the method applies to any country with a VAT and a firm survey.
